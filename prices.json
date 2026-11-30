@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -10,7 +10,7 @@
   {
    "chain": "רמי לוי",
    "status": "תקין",
-   "stores": 8
+   "stores": 7
   },
   {
    "chain": "ויקטורי",
@@ -280,10 +280,10 @@
    "barcode": "8858271003136",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
-   "price": 9.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 3.96
+   "unit_price": 4.76
   },
   {
    "item": "mushroom sauce",
@@ -452,19 +452,19 @@
   },
   {
    "item": "טבליות למדיח",
-   "product": "טבליות למדיח פאוארבו",
-   "barcode": "4640018993398",
+   "product": "קפסולות למדיח בניחוח",
+   "barcode": "7290112005168",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 63.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 63.9
+   "unit_price": 10.24
   },
   {
    "item": "טבליות למדיח",
-   "product": "טבליות למדיח פאוארבו",
-   "barcode": "4640018993398",
+   "product": "קפסולות למדיח בניחוח",
+   "barcode": "7290112005168",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
    "price": 63.9,
@@ -474,8 +474,8 @@
   },
   {
    "item": "טבליות למדיח",
-   "product": "טבליות למדיח פאוארבו",
-   "barcode": "4640018993398",
+   "product": "קפסולות למדיח בניחוח",
+   "barcode": "7290112005168",
    "chain": "שופרסל",
    "branch": "שלי רמת גן- מרום נווה",
    "price": 67.9,
@@ -485,25 +485,25 @@
   },
   {
    "item": "טבליות למדיח",
-   "product": "טבליות למדיח פאוארבו",
-   "barcode": "4640018993398",
+   "product": "קפסולות למדיח בניחוח",
+   "barcode": "7290112005168",
    "chain": "אושר עד",
    "branch": "בני ברק",
-   "price": 56.9,
+   "price": 58.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 0.95
+   "unit_price": 0.98
   },
   {
    "item": "טבליות למדיח",
-   "product": "≈ טבליות למדיח פיניש פ",
-   "barcode": "7290112007117",
+   "product": "≈ קפסולות למדיח פיירי",
+   "barcode": "8700216236164",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
-   "price": 39.9,
+   "price": 54.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 0.73
+   "unit_price": 1.14
   },
   {
    "item": "מלח למדיח",
@@ -940,10 +940,10 @@
    "barcode": "4412784",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 8.9
   },
   {
    "item": "עגבניות",
@@ -1171,10 +1171,10 @@
    "barcode": "4412807",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 10.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 10.9
   },
   {
    "item": "מלון",
@@ -1347,10 +1347,10 @@
    "barcode": "4412746",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 12.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 12.9
+   "unit_price": 11.9
   },
   {
    "item": "פלפל חריף ירוק",
@@ -1424,10 +1424,10 @@
    "barcode": "7290000000108",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 4.9,
+   "price": 5.5,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 4.9
+   "unit_price": 5.5
   },
   {
    "item": "בצל לבן",
@@ -1446,10 +1446,10 @@
    "barcode": "9913019",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 6.9,
+   "price": 5.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 5.9
   },
   {
    "item": "בצל לבן",
@@ -1490,10 +1490,10 @@
    "barcode": "7290009000504",
    "chain": "אושר עד",
    "branch": "בני ברק",
-   "price": 2.9,
+   "price": 3.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 2.9
+   "unit_price": 3.9
   },
   {
    "item": "כרוב",
@@ -1611,10 +1611,10 @@
    "barcode": "7290000000122",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 5.9,
+   "price": 6.7,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.9
+   "unit_price": 6.7
   },
   {
    "item": "תפוזים",
@@ -1644,10 +1644,10 @@
    "barcode": "4412432",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 10.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 10.9
+   "unit_price": 8.9
   },
   {
    "item": "תפוזים",
@@ -1710,10 +1710,10 @@
    "barcode": "4412586",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 13.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 13.9
+   "unit_price": 11.9
   },
   {
    "item": "לימונים",
@@ -1959,7 +1959,7 @@
    },
    {
     "barcode": "7290002627067",
-    "name": "שייטל מיושן מקפוא מוכשר",
+    "name": "שייטל מעובד מופשר מוכשר",
     "chains": [
      "SHUFERSAL"
     ],
@@ -2109,20 +2109,20 @@
     "min_price": 107.0
    },
    {
+    "barcode": "7290117265840",
+    "name": "גבינת פרמזן מגורדת",
+    "chains": [
+     "YOHANANOF"
+    ],
+    "min_price": 18.9
+   },
+   {
     "barcode": "7290002370512",
     "name": "גבינת פרמז'ן רמי לוי",
     "chains": [
      "RAMI_LEVY"
     ],
     "min_price": 98.0
-   },
-   {
-    "barcode": "7290002837022",
-    "name": "פרמזן מגורד",
-    "chains": [
-     "YOHANANOF"
-    ],
-    "min_price": 95.0
    }
   ],
   "רצועות שייטל": [
@@ -2350,17 +2350,6 @@
   ],
   "טבליות למדיח": [
    {
-    "barcode": "4640018993398",
-    "name": "טבליות למדיח פאוארבו",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 56.9
-   },
-   {
     "barcode": "7290112005168",
     "name": "קפסולות למדיח בניחוח",
     "chains": [
@@ -2370,6 +2359,17 @@
      "YOHANANOF"
     ],
     "min_price": 58.9
+   },
+   {
+    "barcode": "4640018993398",
+    "name": "טבליות למדיח פאוארבו",
+    "chains": [
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 56.9
    },
    {
     "barcode": "7290112006462",
@@ -2393,6 +2393,16 @@
     "min_price": 19.9
    },
    {
+    "barcode": "8001841893990",
+    "name": "טבליות למדיח פלטינום פיירי 37 יחידות",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "TIV_TAAM"
+    ],
+    "min_price": 39.9
+   },
+   {
     "barcode": "7290108352009",
     "name": "קפסולות גל למדיח סנו ספארק 50 יח",
     "chains": [
@@ -2401,15 +2411,6 @@
      "TIV_TAAM"
     ],
     "min_price": 44.9
-   },
-   {
-    "barcode": "8001841893990",
-    "name": "טבליות למדיח פלטינום פיירי 37 יחידות",
-    "chains": [
-     "KESHET",
-     "TIV_TAAM"
-    ],
-    "min_price": 39.9
    }
   ],
   "מלח למדיח": [
@@ -2498,14 +2499,6 @@
      "RAMI_LEVY"
     ],
     "min_price": 9.9
-   },
-   {
-    "barcode": "5908252014064",
-    "name": "גל לניקוי אסלה פאוור",
-    "chains": [
-     "KESHET"
-    ],
-    "min_price": 11.9
    }
   ],
   "מגבונים האגיס חלב": [
@@ -2638,19 +2631,6 @@
     "min_price": 6.6
    },
    {
-    "barcode": "7290000041452",
-    "name": "קוטג מהדרין 9%  250 גרם",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 5.9
-   },
-   {
     "barcode": "7290002868996",
     "name": "קוטג 5% שומן 250ג טרה",
     "chains": [
@@ -2662,6 +2642,19 @@
      "YOHANANOF"
     ],
     "min_price": 6.0
+   },
+   {
+    "barcode": "7290000041452",
+    "name": "קוטג מהדרין 9%  250 גרם",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 5.9
    }
   ],
   "שניצל תירס 99 קלוריות": [
@@ -3169,16 +3162,6 @@
     "min_price": 12.9
    },
    {
-    "barcode": "7290115678598",
-    "name": "חסה אייסברג 300גר טע",
-    "chains": [
-     "KESHET",
-     "RAMI_LEVY",
-     "YOHANANOF"
-    ],
-    "min_price": 10.9
-   },
-   {
     "barcode": "7290013366634",
     "name": "חסה סלנובה הידרופוני )ק(",
     "chains": [
@@ -3187,6 +3170,16 @@
      "YOHANANOF"
     ],
     "min_price": 11.9
+   },
+   {
+    "barcode": "7290115678598",
+    "name": "חסה אייסברג 300גר טע",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "YOHANANOF"
+    ],
+    "min_price": 10.9
    },
    {
     "barcode": "7290016823257",
@@ -3266,7 +3259,7 @@
     "chains": [
      "TIV_TAAM"
     ],
-    "min_price": 12.9
+    "min_price": 11.9
    }
   ],
   "צנוניות": [
@@ -3346,7 +3339,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 4.9
+    "min_price": 5.5
    },
    {
     "barcode": "7290000960906",
@@ -3362,7 +3355,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 4.9
+    "min_price": 5.5
    },
    {
     "barcode": "620",
@@ -3521,7 +3514,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 5.9
+    "min_price": 6.7
    },
    {
     "barcode": "7290000000230",
@@ -3688,16 +3681,16 @@
     "min_price": 24.9
    },
    {
-    "barcode": "7290000128867",
-    "name": "עגבניות שרי לובלו",
+    "barcode": "7290000000390",
+    "name": "עגבניות שרי וויטני",
     "chains": [
      "RAMI_LEVY"
     ],
     "min_price": 18.9
    },
    {
-    "barcode": "7290000000390",
-    "name": "עגבניות שרי וויטני",
+    "barcode": "7290000128867",
+    "name": "עגבניות שרי לובלו",
     "chains": [
      "RAMI_LEVY"
     ],
