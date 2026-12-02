@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -1633,10 +1633,10 @@
    "barcode": "7290000000122",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 6.7,
+   "price": 6.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.7
+   "unit_price": 6.9
   },
   {
    "item": "תפוזים",
@@ -2928,12 +2928,12 @@
     "min_price": 13.9
    },
    {
-    "barcode": "7290000000162",
-    "name": "עגבניות שרי פרימיום",
+    "barcode": "7290013128867",
+    "name": "עגבניות שרי לובלו",
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 24.9
+    "min_price": 18.9
    }
   ],
   "בצל ירוק": [
@@ -3431,20 +3431,20 @@
     "min_price": 4.9
    },
    {
+    "barcode": "7290000942315",
+    "name": "כרוב אדום אורגני",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 18.9
+   },
+   {
     "barcode": "7290000916248",
     "name": "כרוב לבן אורגני",
     "chains": [
      "SHUFERSAL"
     ],
     "min_price": 16.9
-   },
-   {
-    "barcode": "7290000001090",
-    "name": "כרוב לבן",
-    "chains": [
-     "RAMI_LEVY"
-    ],
-    "min_price": 4.9
    }
   ],
   "תירס": [
@@ -3545,7 +3545,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.7
+    "min_price": 6.9
    },
    {
     "barcode": "7290000000230",
@@ -3587,7 +3587,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 7.7
+    "min_price": 7.8
    },
    {
     "barcode": "7290000001117",
@@ -3688,20 +3688,20 @@
     "min_price": 21.7
    },
    {
-    "barcode": "7290000000162",
-    "name": "עגבניות שרי פרימיום",
-    "chains": [
-     "RAMI_LEVY"
-    ],
-    "min_price": 24.9
-   },
-   {
     "barcode": "7290013128867",
     "name": "עגבניות שרי לובלו",
     "chains": [
      "RAMI_LEVY"
     ],
     "min_price": 18.9
+   },
+   {
+    "barcode": "7290000000162",
+    "name": "עגבניות שרי פרימיום",
+    "chains": [
+     "RAMI_LEVY"
+    ],
+    "min_price": 24.9
    },
    {
     "barcode": "7290000000313",
