@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -947,6 +947,17 @@
   },
   {
    "item": "עגבניות",
+   "product": "עגבניה (לק\"ג)",
+   "barcode": "7290000000100",
+   "chain": "רמי לוי",
+   "branch": "רמת גן  איילון",
+   "price": 6.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 6.9
+  },
+  {
+   "item": "עגבניות",
    "product": "עגבניות (לק\"ג)",
    "barcode": "4412784",
    "chain": "טיב טעם",
@@ -955,17 +966,6 @@
    "promo_price": null,
    "promo_desc": "",
    "unit_price": 8.9
-  },
-  {
-   "item": "עגבניות",
-   "product": "עגבניה (לק\"ג)",
-   "barcode": "7290000051002",
-   "chain": "רמי לוי",
-   "branch": "רמת גן  איילון",
-   "price": 6.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 6.9
   },
   {
    "item": "עגבניות",
@@ -1501,10 +1501,10 @@
    "barcode": "7290000000109",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 4.9,
+   "price": 3.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 4.9
+   "unit_price": 3.9
   },
   {
    "item": "כרוב",
@@ -2579,8 +2579,8 @@
     "min_price": 39.9
    },
    {
-    "barcode": "7290000197425",
-    "name": "האגיס פרידום דריי מידה3",
+    "barcode": "7290000197463",
+    "name": "האגיס פרידום דריי 4+",
     "chains": [
      "KESHET",
      "OSHER_AD",
@@ -3028,7 +3028,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 4.4
+    "min_price": 3.9
    },
    {
     "barcode": "7290000000249",
@@ -3420,7 +3420,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 4.9
+    "min_price": 3.9
    },
    {
     "barcode": "7290000000110",
