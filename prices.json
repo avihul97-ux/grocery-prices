@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -540,14 +540,14 @@
   },
   {
    "item": "מלח למדיח",
-   "product": "מלח למדיח סנו בפארק 2 קג",
-   "barcode": "7290107280716",
+   "product": "≈ מלח אקולוגי למדיח קל",
+   "barcode": "9005835312718",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
-   "price": 11.9,
+   "price": 14.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.95
+   "unit_price": 14.9
   },
   {
    "item": "נוזל לניקוי אסלה",
@@ -1421,7 +1421,7 @@
   {
    "item": "בצל לבן",
    "product": "בצל יבש (לק\"ג)",
-   "barcode": "7290000000108",
+   "barcode": "7290000001083",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 5.5,
@@ -1750,8 +1750,8 @@
   },
   {
    "item": "תפוחי אדמה",
-   "product": "תפוח אדמה לאפיה (לק\"ג)",
-   "barcode": "7290000000169",
+   "product": "תפוח אדמה לבן (לק\"ג)",
+   "barcode": "104",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
    "price": 5.9,
@@ -2418,7 +2418,6 @@
     "barcode": "7290107280716",
     "name": "מלח למדיח סנו בפארק 2 קג",
     "chains": [
-     "KESHET",
      "RAMI_LEVY",
      "TIV_TAAM",
      "YOHANANOF"
@@ -2566,8 +2565,8 @@
     "min_price": 39.9
    },
    {
-    "barcode": "7290000262413",
-    "name": "האגיס אקסטרה קר מידה 5",
+    "barcode": "7290000205762",
+    "name": "האגיס אקסטרה קר מידה 3",
     "chains": [
      "KESHET",
      "OSHER_AD",
@@ -3087,19 +3086,6 @@
     "min_price": 7.2
    },
    {
-    "barcode": "7290000056845",
-    "name": "חלב קרטון 3% תנובה 1.5 ליטר",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 10.8
-   },
-   {
     "barcode": "7290004131074",
     "name": "חלב קרטון+פקק 3% תנובה 1 ליטר",
     "chains": [
@@ -3150,6 +3136,19 @@
      "YOHANANOF"
     ],
     "min_price": 14.4
+   },
+   {
+    "barcode": "7290000042435",
+    "name": "חלב דל שומן בקרטון+פקק 1 ליטר 1%",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 6.8
    }
   ],
   "חסה": [
@@ -3185,16 +3184,6 @@
     "min_price": 11.9
    },
    {
-    "barcode": "7290016823257",
-    "name": "חסה סלנובה מהדרין יח",
-    "chains": [
-     "KESHET",
-     "RAMI_LEVY",
-     "YOHANANOF"
-    ],
-    "min_price": 11.9
-   },
-   {
     "barcode": "7290013366665",
     "name": "חסה גמביט קראנצית כרמלים יחידה",
     "chains": [
@@ -3203,6 +3192,16 @@
      "YOHANANOF"
     ],
     "min_price": 13.9
+   },
+   {
+    "barcode": "7290016823257",
+    "name": "חסה סלנובה מהדרין יח",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "YOHANANOF"
+    ],
+    "min_price": 11.9
    },
    {
     "barcode": "7290000000978",
@@ -3554,20 +3553,20 @@
     "min_price": 12.9
    },
    {
-    "barcode": "7290000001117",
-    "name": "לימון",
-    "chains": [
-     "RAMI_LEVY"
-    ],
-    "min_price": 5.0
-   },
-   {
     "barcode": "7290000000117",
     "name": "לימון",
     "chains": [
      "RAMI_LEVY"
     ],
     "min_price": 7.8
+   },
+   {
+    "barcode": "7290000001117",
+    "name": "לימון",
+    "chains": [
+     "RAMI_LEVY"
+    ],
+    "min_price": 5.0
    },
    {
     "barcode": "7290000000517",
