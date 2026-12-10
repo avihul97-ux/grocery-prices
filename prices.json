@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -56,14 +56,14 @@
  "prices": [
   {
    "item": "שייטל",
-   "product": "שייטל טרי מוכשר (לק\"ג)",
-   "barcode": "7290000933269",
+   "product": "שייטל מצונן כשר (לק\"ג)",
+   "barcode": "7290006461650",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- קסם",
-   "price": 139.9,
+   "branch": "שופרסל אקספרס הרוא\"ה רמת גן",
+   "price": 149.0,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 139.9
+   "unit_price": 149.0
   },
   {
    "item": "שייטל",
@@ -970,7 +970,7 @@
   {
    "item": "עגבניות",
    "product": "עגבניה (לק\"ג)",
-   "barcode": "7290000000100",
+   "barcode": "7290000051002",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 6.9,
@@ -1655,10 +1655,10 @@
    "barcode": "7290000000122",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 6.7,
+   "price": 5.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.7
+   "unit_price": 5.9
   },
   {
    "item": "תפוזים",
@@ -2034,12 +2034,12 @@
     "min_price": 149.0
    },
    {
-    "barcode": "7290000933269",
-    "name": "שייטל טרי מוכשר",
+    "barcode": "400389",
+    "name": "שייטל להקפצה טרי",
     "chains": [
-     "SHUFERSAL"
+     "YOHANANOF"
     ],
-    "min_price": 139.9
+    "min_price": 109.9
    }
   ],
   "פסטרמות": [
@@ -2358,6 +2358,17 @@
     "min_price": 9.8
    },
    {
+    "barcode": "7290000267050",
+    "name": "שקד טבעי טחון100ג-שקדיה",
+    "chains": [
+     "KESHET",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 11.9
+   },
+   {
     "barcode": "7290117906538",
     "name": "שקדים קלופים גביע אקסטרה 170 גר",
     "chains": [
@@ -2396,15 +2407,6 @@
      "TIV_TAAM"
     ],
     "min_price": 17.9
-   },
-   {
-    "barcode": "7290006241214",
-    "name": "שקדים טבעיים 200 גרם",
-    "chains": [
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 19.9
    }
   ],
   "טבליות למדיח": [
@@ -2420,17 +2422,6 @@
     "min_price": 59.9
    },
    {
-    "barcode": "7290112005168",
-    "name": "קפסולות למדיח בניחוח",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 58.9
-   },
-   {
     "barcode": "4640018993398",
     "name": "טבליות למדיח פאוארבו",
     "chains": [
@@ -2440,6 +2431,17 @@
      "YOHANANOF"
     ],
     "min_price": 56.9
+   },
+   {
+    "barcode": "7290112005168",
+    "name": "קפסולות למדיח בניחוח",
+    "chains": [
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 58.9
    },
    {
     "barcode": "7290112006462",
@@ -3248,17 +3250,6 @@
     "min_price": 12.9
    },
    {
-    "barcode": "7290016823257",
-    "name": "חסה סלנובה מהדרין יח",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "YOHANANOF"
-    ],
-    "min_price": 11.9
-   },
-   {
     "barcode": "7290016334500",
     "name": "חסה לבבות בשקית (ק)",
     "chains": [
@@ -3278,6 +3269,16 @@
      "YOHANANOF"
     ],
     "min_price": 11.9
+   },
+   {
+    "barcode": "7290013366665",
+    "name": "חסה גמביט קראנצית כרמלים יחידה",
+    "chains": [
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 13.9
    },
    {
     "barcode": "7290006704269",
@@ -3593,7 +3594,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.7
+    "min_price": 5.9
    },
    {
     "barcode": "7290000000230",
