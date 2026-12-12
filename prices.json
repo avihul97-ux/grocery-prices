@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -56,14 +56,14 @@
  "prices": [
   {
    "item": "שייטל",
-   "product": "שייטל מצונן כשר (לק\"ג)",
-   "barcode": "7290006461650",
+   "product": "שייטל בקר מנוקר קפואמוכש (לק\"ג)",
+   "barcode": "7290000973685",
    "chain": "שופרסל",
-   "branch": "שופרסל אקספרס הרוא\"הרמת גן",
-   "price": 149.0,
+   "branch": "שלי רמת גן- מרום נווה",
+   "price": 99.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 149.0
+   "unit_price": 99.9
   },
   {
    "item": "שייטל",
@@ -961,7 +961,7 @@
    "product": "עגבניה (לק\"ג)",
    "barcode": "7290000000022",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- קריניצי",
+   "branch": "שלי רמת גן- מרום נווה",
    "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
@@ -1027,7 +1027,7 @@
    "product": "מלפפון (לק\"ג)",
    "barcode": "7290000000046",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- קריניצי",
+   "branch": "שלי רמת גן- מרום נווה",
    "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
@@ -1083,10 +1083,10 @@
    "barcode": "4",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
-   "price": 8.9,
+   "price": 9.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 8.9
+   "unit_price": 9.9
   },
   {
    "item": "לימונים",
@@ -1408,17 +1408,6 @@
    "unit_price": 4.65
   },
   {
-   "item": "יין אדום",
-   "product": "≈ יין קודורניו - גראנש אדום 750 מ\"ל",
-   "barcode": "8410013024498",
-   "chain": "טיב טעם",
-   "branch": "דלי כורזין גבעתיים",
-   "price": 59.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 7.99
-  },
-  {
    "item": "יין לבן",
    "product": "יין VISION לבן  יבש 750 מל",
    "barcode": "7290015781053",
@@ -1607,58 +1596,47 @@
   },
   {
    "item": "חסה",
-   "product": "חסה אייסברג 300גר טע",
-   "barcode": "7290115678598",
+   "product": "חסה לאליק מהדרין מרי",
+   "barcode": "7290018795385",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 10.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 3.63
-  },
-  {
-   "item": "חסה",
-   "product": "חסה אייסברג 300גר טע",
-   "barcode": "7290115678598",
-   "chain": "אושר עד",
-   "branch": "תל אביב",
-   "price": 11.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 3.97
-  },
-  {
-   "item": "חסה",
-   "product": "חסה אייסברג 300גר טע",
-   "barcode": "7290115678598",
-   "chain": "יוחננוף",
-   "branch": "בן צבי תל אביב",
-   "price": 11.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 3.97
-  },
-  {
-   "item": "חסה",
-   "product": "חסה אייסברג 300גר טע",
-   "barcode": "7290115678598",
-   "chain": "קשת טעמים",
-   "branch": "קרית אליעזר",
-   "price": 14.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 4.97
-  },
-  {
-   "item": "חסה",
-   "product": "≈ חסה אייסברג שטופה (ק)",
-   "barcode": "7296073108351",
-   "chain": "שופרסל",
-   "branch": "שלי רמת גן- קסם",
    "price": 13.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 4.63
+   "unit_price": 13.9
+  },
+  {
+   "item": "חסה",
+   "product": "חסה לאליק מהדרין מרי",
+   "barcode": "7290018795385",
+   "chain": "אושר עד",
+   "branch": "בני ברק",
+   "price": 12.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 12.9
+  },
+  {
+   "item": "חסה",
+   "product": "חסה לאליק מהדרין מרי",
+   "barcode": "7290018795385",
+   "chain": "יוחננוף",
+   "branch": "תל אביב  נחלת יצחק",
+   "price": 13.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 13.9
+  },
+  {
+   "item": "חסה",
+   "product": "חסה לאליק מהדרין מרי",
+   "barcode": "7290018795385",
+   "chain": "קשת טעמים",
+   "branch": "קרית אליעזר",
+   "price": 13.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 13.9
   },
   {
    "item": "בולגרית",
@@ -2421,8 +2399,8 @@
   },
   {
    "item": "עגבניות שרי",
-   "product": "עגבניות שרי וויטני (לק\"ג)",
-   "barcode": "7290000000390",
+   "product": "עגבניות שרי לובלו (לק\"ג)",
+   "barcode": "7290000128867",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 18.9,
@@ -2604,14 +2582,6 @@
     "min_price": 109.9
    },
    {
-    "barcode": "7290006461650",
-    "name": "שייטל מצונן כשר",
-    "chains": [
-     "SHUFERSAL"
-    ],
-    "min_price": 149.0
-   },
-   {
     "barcode": "7290000308868",
     "name": "שייטל אנגוס טרי",
     "chains": [
@@ -2634,6 +2604,14 @@
      "YOHANANOF"
     ],
     "min_price": 109.9
+   },
+   {
+    "barcode": "7290019911616",
+    "name": "שייטל עגל טרי",
+    "chains": [
+     "TIV_TAAM"
+    ],
+    "min_price": 104.9
    }
   ],
   "פסטרמות": [
@@ -3996,18 +3974,6 @@
     "min_price": 39.1
    },
    {
-    "barcode": "7290008670159",
-    "name": "יין לבן יסמין רקנאטי",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 36.5
-   },
-   {
     "barcode": "7290015781275",
     "name": "יין MOSCATO מוסקטו לבן 750 מל",
     "chains": [
@@ -4030,6 +3996,17 @@
      "YOHANANOF"
     ],
     "min_price": 44.9
+   },
+   {
+    "barcode": "7290000521015",
+    "name": "יין לבן יבש של סגל750מ\"ל",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 21.5
    }
   ],
   "כוכב אניס": [
@@ -4161,17 +4138,6 @@
   ],
   "חסה": [
    {
-    "barcode": "7290115678598",
-    "name": "חסה אייסברג 300גר טע",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "YOHANANOF"
-    ],
-    "min_price": 10.9
-   },
-   {
     "barcode": "7290018795385",
     "name": "חסה לאליק מהדרין מרי",
     "chains": [
@@ -4181,6 +4147,17 @@
      "YOHANANOF"
     ],
     "min_price": 12.9
+   },
+   {
+    "barcode": "7290115678598",
+    "name": "חסה אייסברג 300גר טע",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "YOHANANOF"
+    ],
+    "min_price": 10.9
    },
    {
     "barcode": "7290016334500",
