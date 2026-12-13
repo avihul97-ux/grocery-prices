@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -2169,13 +2169,13 @@
   {
    "item": "בצל לבן",
    "product": "בצל יבש (לק\"ג)",
-   "barcode": "7290000000108",
+   "barcode": "7290000001083",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 5.5,
+   "price": 4.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.5
+   "unit_price": 4.9
   },
   {
    "item": "בצל לבן",
@@ -2993,17 +2993,6 @@
     "min_price": 59.9
    },
    {
-    "barcode": "7290112005168",
-    "name": "קפסולות למדיח בניחוח",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 58.9
-   },
-   {
     "barcode": "4640018993398",
     "name": "טבליות למדיח פאוארבו",
     "chains": [
@@ -3013,6 +3002,17 @@
      "YOHANANOF"
     ],
     "min_price": 56.9
+   },
+   {
+    "barcode": "7290112005168",
+    "name": "קפסולות למדיח בניחוח",
+    "chains": [
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 58.9
    },
    {
     "barcode": "7290112006462",
@@ -4302,14 +4302,6 @@
     "min_price": 19.9
    },
    {
-    "barcode": "74",
-    "name": "שום ירוק טרי",
-    "chains": [
-     "KESHET"
-    ],
-    "min_price": 15.9
-   },
-   {
     "barcode": "7290001680131",
     "name": "שום פרוס",
     "chains": [
@@ -4324,6 +4316,14 @@
      "YOHANANOF"
     ],
     "min_price": 60.0
+   },
+   {
+    "barcode": "90207",
+    "name": "שום במשקל",
+    "chains": [
+     "TIV_TAAM"
+    ],
+    "min_price": 29.9
    }
   ],
   "תפוחים ירוקים": [
@@ -4750,7 +4750,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 5.5
+    "min_price": 4.9
    },
    {
     "barcode": "7290000960906",
@@ -4766,7 +4766,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 5.5
+    "min_price": 4.9
    },
    {
     "barcode": "620",
@@ -5065,7 +5065,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 7.9
+    "min_price": 6.9
    }
   ],
   "גמבה צהובה": [
