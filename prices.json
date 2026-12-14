@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -961,22 +961,22 @@
    "product": "עגבניה (לק\"ג)",
    "barcode": "7290000000022",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- מרום נווה",
-   "price": 8.9,
+   "branch": "שלי רמת גן- קריניצי",
+   "price": 9.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 8.9
+   "unit_price": 9.9
   },
   {
    "item": "עגבניות",
    "product": "עגבניה (לק\"ג)",
-   "barcode": "7290000051002",
+   "barcode": "7290000000100",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 6.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 8.9
   },
   {
    "item": "עגבניות",
@@ -1027,7 +1027,18 @@
    "product": "מלפפון (לק\"ג)",
    "barcode": "7290000000046",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- מרום נווה",
+   "branch": "שלי רמת גן- קריניצי",
+   "price": 9.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 9.9
+  },
+  {
+   "item": "מלפפונים",
+   "product": "מלפפון (לק\"ג)",
+   "barcode": "7290000001014",
+   "chain": "רמי לוי",
+   "branch": "רמת גן  איילון",
    "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
@@ -1036,24 +1047,13 @@
   {
    "item": "מלפפונים",
    "product": "מלפפון (לק\"ג)",
-   "barcode": "7290000001014",
-   "chain": "רמי לוי",
-   "branch": "רמת גן  איילון",
-   "price": 6.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 6.9
-  },
-  {
-   "item": "מלפפונים",
-   "product": "מלפפון (לק\"ג)",
    "barcode": "7290009000207",
    "chain": "אושר עד",
-   "branch": "תל אביב",
-   "price": 6.9,
+   "branch": "בני ברק",
+   "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 7.9
   },
   {
    "item": "מלפפונים",
@@ -1061,10 +1061,10 @@
    "barcode": "7290000000695",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
-   "price": 6.9,
+   "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 7.9
   },
   {
    "item": "מלפפונים",
@@ -1072,10 +1072,10 @@
    "barcode": "4412814",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 8.9,
+   "price": 9.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 8.9
+   "unit_price": 9.9
   },
   {
    "item": "מלפפונים",
@@ -1138,10 +1138,10 @@
    "barcode": "4412586",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 13.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 13.9
+   "unit_price": 11.9
   },
   {
    "item": "לימונים",
@@ -1204,10 +1204,10 @@
    "barcode": "4412432",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 10.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 10.9
+   "unit_price": 8.9
   },
   {
    "item": "תפוזים",
@@ -1596,47 +1596,58 @@
   },
   {
    "item": "חסה",
-   "product": "חסה לאליק מהדרין מרי",
-   "barcode": "7290018795385",
+   "product": "חסה אייסברג 300גר טע",
+   "barcode": "7290115678598",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 13.9,
+   "price": 10.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 13.9
+   "unit_price": 3.63
   },
   {
    "item": "חסה",
-   "product": "חסה לאליק מהדרין מרי",
-   "barcode": "7290018795385",
+   "product": "חסה אייסברג 300גר טע",
+   "barcode": "7290115678598",
    "chain": "אושר עד",
-   "branch": "בני ברק",
-   "price": 12.9,
+   "branch": "תל אביב",
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 12.9
+   "unit_price": 3.97
   },
   {
    "item": "חסה",
-   "product": "חסה לאליק מהדרין מרי",
-   "barcode": "7290018795385",
+   "product": "חסה אייסברג 300גר טע",
+   "barcode": "7290115678598",
    "chain": "יוחננוף",
-   "branch": "תל אביב  נחלת יצחק",
-   "price": 13.9,
+   "branch": "בן צבי תל אביב",
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 13.9
+   "unit_price": 3.97
   },
   {
    "item": "חסה",
-   "product": "חסה לאליק מהדרין מרי",
-   "barcode": "7290018795385",
+   "product": "חסה אייסברג 300גר טע",
+   "barcode": "7290115678598",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
+   "price": 14.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 4.97
+  },
+  {
+   "item": "חסה",
+   "product": "≈ חסה אייסברג שטופה (ק)",
+   "barcode": "7296073108351",
+   "chain": "שופרסל",
+   "branch": "שלי רמת גן- קסם",
    "price": 13.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 13.9
+   "unit_price": 4.63
   },
   {
    "item": "בולגרית",
@@ -1929,11 +1940,11 @@
    "product": "מלון (לק\"ג)",
    "barcode": "7290000000140",
    "chain": "רמי לוי",
-   "branch": "רמת גן  איילון",
-   "price": 4.9,
+   "branch": "בן גוריון גבעתיים",
+   "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 4.9
+   "unit_price": 7.9
   },
   {
    "item": "מלון",
@@ -2169,7 +2180,7 @@
   {
    "item": "בצל לבן",
    "product": "בצל יבש (לק\"ג)",
-   "barcode": "7290000001083",
+   "barcode": "7290000000108",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 4.9,
@@ -2194,10 +2205,10 @@
    "barcode": "9913019",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 6.9,
+   "price": 5.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 5.9
   },
   {
    "item": "בצל לבן",
@@ -2227,10 +2238,10 @@
    "barcode": "7290000000109",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 2.9,
+   "price": 3.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 2.9
+   "unit_price": 3.9
   },
   {
    "item": "כרוב",
@@ -2238,10 +2249,10 @@
    "barcode": "7290009000504",
    "chain": "אושר עד",
    "branch": "בני ברק",
-   "price": 2.9,
+   "price": 3.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 2.9
+   "unit_price": 3.9
   },
   {
    "item": "כרוב",
@@ -2366,8 +2377,8 @@
   },
   {
    "item": "תפוחי אדמה",
-   "product": "תפוח אדמה לבן (לק\"ג)",
-   "barcode": "104",
+   "product": "תפוח אדמה לאפיה (לק\"ג)",
+   "barcode": "7290000000169",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
    "price": 5.9,
@@ -2993,17 +3004,6 @@
     "min_price": 59.9
    },
    {
-    "barcode": "4640018993398",
-    "name": "טבליות למדיח פאוארבו",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 56.9
-   },
-   {
     "barcode": "7290112005168",
     "name": "קפסולות למדיח בניחוח",
     "chains": [
@@ -3013,6 +3013,17 @@
      "YOHANANOF"
     ],
     "min_price": 58.9
+   },
+   {
+    "barcode": "4640018993398",
+    "name": "טבליות למדיח פאוארבו",
+    "chains": [
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 56.9
    },
    {
     "barcode": "7290112006462",
@@ -3274,19 +3285,6 @@
     "min_price": 6.6
    },
    {
-    "barcode": "7290002868996",
-    "name": "קוטג 5% שומן 250ג טרה",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 6.0
-   },
-   {
     "barcode": "7290000041452",
     "name": "קוטג מהדרין 9%  250 גרם",
     "chains": [
@@ -3298,6 +3296,19 @@
      "YOHANANOF"
     ],
     "min_price": 5.9
+   },
+   {
+    "barcode": "7290002868996",
+    "name": "קוטג 5% שומן 250ג טרה",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 6.0
    }
   ],
   "שניצל תירס 99 קלוריות": [
@@ -3411,18 +3422,6 @@
     "min_price": 7.9
    },
    {
-    "barcode": "7290000209371",
-    "name": "תירס מתוק מארז 3*123",
-    "chains": [
-     "KESHET",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 15.9
-   },
-   {
     "barcode": "7290000208893",
     "name": "תירס מתוק לייט 246 ג",
     "chains": [
@@ -3432,6 +3431,17 @@
      "YOHANANOF"
     ],
     "min_price": 6.9
+   },
+   {
+    "barcode": "7290000208145",
+    "name": "תירס מתוק לייט 335 ג",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM"
+    ],
+    "min_price": 9.9
    },
    {
     "barcode": "6902023070807",
@@ -3530,7 +3540,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 8.9
+    "min_price": 9.9
    },
    {
     "barcode": "7290000000100",
@@ -3538,7 +3548,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.9
+    "min_price": 8.9
    },
    {
     "barcode": "7290000000641",
@@ -3564,7 +3574,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 7.9
+    "min_price": 9.9
    },
    {
     "barcode": "7290000000101",
@@ -3572,7 +3582,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.9
+    "min_price": 7.9
    },
    {
     "barcode": "7290000001014",
@@ -3580,7 +3590,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.9
+    "min_price": 7.9
    },
    {
     "barcode": "7290000960548",
@@ -3604,7 +3614,7 @@
     "chains": [
      "OSHER_AD"
     ],
-    "min_price": 6.9
+    "min_price": 7.9
    }
   ],
   "לימונים": [
@@ -4138,17 +4148,6 @@
   ],
   "חסה": [
    {
-    "barcode": "7290018795385",
-    "name": "חסה לאליק מהדרין מרי",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "YOHANANOF"
-    ],
-    "min_price": 12.9
-   },
-   {
     "barcode": "7290115678598",
     "name": "חסה אייסברג 300גר טע",
     "chains": [
@@ -4158,6 +4157,17 @@
      "YOHANANOF"
     ],
     "min_price": 10.9
+   },
+   {
+    "barcode": "7290018795385",
+    "name": "חסה לאליק מהדרין מרי",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "YOHANANOF"
+    ],
+    "min_price": 12.9
    },
    {
     "barcode": "7290016334500",
@@ -4191,14 +4201,14 @@
     "min_price": 13.9
    },
    {
-    "barcode": "7290006704269",
-    "name": "חסה אייסברג עגולה מר",
+    "barcode": "7290016823257",
+    "name": "חסה סלנובה מהדרין",
     "chains": [
      "KESHET",
      "OSHER_AD",
-     "RAMI_LEVY"
+     "YOHANANOF"
     ],
-    "min_price": 6.9
+    "min_price": 11.9
    }
   ],
   "בולגרית": [
@@ -4524,7 +4534,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 4.9
+    "min_price": 7.9
    },
    {
     "barcode": "7290000000408",
@@ -4800,7 +4810,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 2.9
+    "min_price": 3.9
    },
    {
     "barcode": "7290000000110",
@@ -5065,7 +5075,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.9
+    "min_price": 7.9
    }
   ],
   "גמבה צהובה": [
