@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -970,7 +970,7 @@
   {
    "item": "עגבניות",
    "product": "עגבניה (לק\"ג)",
-   "barcode": "7290000000100",
+   "barcode": "7290000051002",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 8.9,
@@ -1160,10 +1160,10 @@
    "barcode": "7290000000122",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 6.8,
+   "price": 5.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.8
+   "unit_price": 5.9
   },
   {
    "item": "תפוזים",
@@ -1929,11 +1929,11 @@
    "product": "מלון (לק\"ג)",
    "barcode": "7290000000140",
    "chain": "רמי לוי",
-   "branch": "בן גוריון גבעתיים",
-   "price": 7.9,
+   "branch": "רמת גן  איילון",
+   "price": 4.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 7.9
+   "unit_price": 4.9
   },
   {
    "item": "מלון",
@@ -2227,10 +2227,10 @@
    "barcode": "7290000000109",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 3.9,
+   "price": 4.3,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 3.9
+   "unit_price": 4.3
   },
   {
    "item": "כרוב",
@@ -2366,8 +2366,8 @@
   },
   {
    "item": "תפוחי אדמה",
-   "product": "תפוח אדמה לאפיה (לק\"ג)",
-   "barcode": "7290000000169",
+   "product": "תפוח אדמה לבן (לק\"ג)",
+   "barcode": "104",
    "chain": "קשת טעמים",
    "branch": "קרית אליעזר",
    "price": 5.9,
@@ -3352,8 +3352,8 @@
     "min_price": 29.9
    },
    {
-    "barcode": "7290118426493",
-    "name": "שניצל תירס קראנצ 490גרם",
+    "barcode": "7290118426479",
+    "name": "שניצל תירס קראנצחריף490",
     "chains": [
      "OSHER_AD",
      "RAMI_LEVY",
@@ -3363,8 +3363,8 @@
     "min_price": 28.9
    },
    {
-    "barcode": "7290118426479",
-    "name": "שניצל תירס קראנצחריף490",
+    "barcode": "7290118426493",
+    "name": "שניצל תירס קראנצ 490גרם",
     "chains": [
      "OSHER_AD",
      "RAMI_LEVY",
@@ -3680,7 +3680,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 6.8
+    "min_price": 5.9
    },
    {
     "barcode": "7290000000230",
@@ -4351,7 +4351,6 @@
     "barcode": "4009300011040",
     "name": "תה ירוק תפוח 20יח*1.75גר",
     "chains": [
-     "KESHET",
      "SHUFERSAL",
      "YOHANANOF"
     ],
@@ -4404,16 +4403,6 @@
     "min_price": 5.9
    },
    {
-    "barcode": "7290000001524",
-    "name": "בצל ירוק מהדרין קטיף",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL"
-    ],
-    "min_price": 6.9
-   },
-   {
     "barcode": "7290006704573",
     "name": "בצל ירוק יח",
     "chains": [
@@ -4421,6 +4410,15 @@
      "YOHANANOF"
     ],
     "min_price": 5.9
+   },
+   {
+    "barcode": "7290000001524",
+    "name": "בצל ירוק כשר (ק)",
+    "chains": [
+     "OSHER_AD",
+     "SHUFERSAL"
+    ],
+    "min_price": 6.9
    },
    {
     "barcode": "7290003996087",
@@ -4524,7 +4522,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 7.9
+    "min_price": 4.9
    },
    {
     "barcode": "7290000000408",
@@ -4799,7 +4797,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 3.9
+    "min_price": 4.3
    },
    {
     "barcode": "7290000000110",
@@ -4818,12 +4816,12 @@
     "min_price": 18.9
    },
    {
-    "barcode": "7290000916248",
-    "name": "כרוב לבן אורגני",
+    "barcode": "7290009000504",
+    "name": "כרוב לבן",
     "chains": [
-     "SHUFERSAL"
+     "OSHER_AD"
     ],
-    "min_price": 12.9
+    "min_price": 3.9
    }
   ],
   "תירס": [
