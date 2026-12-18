@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -136,11 +136,11 @@
    "product": "פסטרמה אקסמעושנת דק120",
    "barcode": "7290109580432",
    "chain": "אושר עד",
-   "branch": "תל אביב",
-   "price": 13.9,
+   "branch": "בני ברק",
+   "price": 14.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 11.58
+   "unit_price": 12.42
   },
   {
    "item": "פסטרמות",
@@ -962,10 +962,10 @@
    "barcode": "4412784",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 10.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 10.9
   },
   {
    "item": "עגבניות",
@@ -1027,7 +1027,7 @@
    "product": "מלפפון (לק\"ג)",
    "barcode": "7290000001014",
    "chain": "רמי לוי",
-   "branch": "רמת גן  איילון",
+   "branch": "בן גוריון גבעתיים",
    "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
@@ -1061,10 +1061,10 @@
    "barcode": "4412814",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 10.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 10.9
   },
   {
    "item": "מלפפונים",
@@ -1127,10 +1127,10 @@
    "barcode": "4412586",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 11.9,
+   "price": 13.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 11.9
+   "unit_price": 13.9
   },
   {
    "item": "לימונים",
@@ -1160,10 +1160,10 @@
    "barcode": "7290000000122",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
-   "price": 5.9,
+   "price": 6.8,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.9
+   "unit_price": 6.8
   },
   {
    "item": "תפוזים",
@@ -1193,10 +1193,10 @@
    "barcode": "4412432",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 8.9,
+   "price": 10.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 8.9
+   "unit_price": 10.9
   },
   {
    "item": "תפוזים",
@@ -2194,10 +2194,10 @@
    "barcode": "9913019",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 5.9,
+   "price": 6.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.9
+   "unit_price": 6.9
   },
   {
    "item": "בצל לבן",
@@ -2994,17 +2994,6 @@
     "min_price": 59.9
    },
    {
-    "barcode": "7290112005168",
-    "name": "קפסולות למדיח בניחוח",
-    "chains": [
-     "OSHER_AD",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 58.9
-   },
-   {
     "barcode": "4640018993398",
     "name": "טבליות למדיח פאוארבו",
     "chains": [
@@ -3014,6 +3003,17 @@
      "YOHANANOF"
     ],
     "min_price": 56.9
+   },
+   {
+    "barcode": "7290112005168",
+    "name": "קפסולות למדיח בניחוח",
+    "chains": [
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "YOHANANOF"
+    ],
+    "min_price": 58.9
    },
    {
     "barcode": "7290112006462",
@@ -3185,8 +3185,8 @@
     "min_price": 19.7
    },
    {
-    "barcode": "7290000197425",
-    "name": "האגיס פרידום דריי מידה3",
+    "barcode": "7290000197463",
+    "name": "האגיס פרידום דריי 4+",
     "chains": [
      "KESHET",
      "OSHER_AD",
@@ -3363,15 +3363,14 @@
     "min_price": 28.9
    },
    {
-    "barcode": "7290118426493",
-    "name": "שניצל תירס קראנצ 490גרם",
+    "barcode": "7290006739407",
+    "name": "שניצל תירס 98 קלוריות630",
     "chains": [
-     "OSHER_AD",
      "RAMI_LEVY",
      "SHUFERSAL",
      "YOHANANOF"
     ],
-    "min_price": 28.9
+    "min_price": 26.9
    }
   ],
   "תירס רגיל": [
@@ -3412,6 +3411,18 @@
     "min_price": 7.9
    },
    {
+    "barcode": "7290000208145",
+    "name": "תירס מתוק לייט 335 ג",
+    "chains": [
+     "KESHET",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 9.9
+   },
+   {
     "barcode": "7290000208893",
     "name": "תירס מתוק לייט 246 ג",
     "chains": [
@@ -3421,17 +3432,6 @@
      "YOHANANOF"
     ],
     "min_price": 6.9
-   },
-   {
-    "barcode": "7290000208145",
-    "name": "תירס מתוק לייט 335 ג",
-    "chains": [
-     "KESHET",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM"
-    ],
-    "min_price": 9.9
    },
    {
     "barcode": "6902023070807",
@@ -3680,7 +3680,7 @@
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 5.9
+    "min_price": 6.8
    },
    {
     "barcode": "7290000000230",
@@ -3761,6 +3761,19 @@
     "min_price": 7.2
    },
    {
+    "barcode": "7290000522326",
+    "name": "חלב טרי מחלבות רמת הגולן 1% בקרטון 1 ליטר",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "RAMI_LEVY",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 6.8
+   },
+   {
     "barcode": "7290106728127",
     "name": "חלב טבעי יוטבתה בבקבוק 3.6% 1 ליטר",
     "chains": [
@@ -3771,18 +3784,6 @@
      "YOHANANOF"
     ],
     "min_price": 8.2
-   },
-   {
-    "barcode": "7290000051352",
-    "name": "חלב מלא 3.8% 1ליטר תנובה",
-    "chains": [
-     "KESHET",
-     "RAMI_LEVY",
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 8.9
    }
   ],
   "חלב סויה": [
@@ -3810,7 +3811,7 @@
      "TIV_TAAM",
      "YOHANANOF"
     ],
-    "min_price": 3.9
+    "min_price": 9.9
    },
    {
     "barcode": "7290004130794",
@@ -4348,15 +4349,6 @@
     "min_price": 7.5
    },
    {
-    "barcode": "4009300011040",
-    "name": "תה ירוק תפוח 20יח*1.75גר",
-    "chains": [
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 18.9
-   },
-   {
     "barcode": "7297588003155",
     "name": "חבל תפוח ירוק בייסיק",
     "chains": [
@@ -4379,6 +4371,14 @@
      "RAMI_LEVY"
     ],
     "min_price": 5.9
+   },
+   {
+    "barcode": "5600289150707",
+    "name": "פרוט תפוח ירוק 60 גר",
+    "chains": [
+     "TIV_TAAM"
+    ],
+    "min_price": 14.9
    }
   ],
   "בצל ירוק": [
