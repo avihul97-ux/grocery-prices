@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -356,7 +356,7 @@
    "product": "קפסולות למדיח 28 יחידות",
    "barcode": "7290112006462",
    "chain": "שופרסל",
-   "branch": "שלי רמת גן- קסם",
+   "branch": "שלי רמת גן- קריניצי",
    "price": 43.9,
    "promo_price": null,
    "promo_desc": "",
@@ -1534,10 +1534,10 @@
    "barcode": "7290000000480",
    "chain": "שופרסל",
    "branch": "שלי רמת גן- קריניצי",
-   "price": 5.9,
+   "price": 6.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.9
+   "unit_price": 6.9
   },
   {
    "item": "בצל לבן",
@@ -3164,6 +3164,15 @@
     "min_price": 59.9
    },
    {
+    "barcode": "7290109924137",
+    "name": "קפסולות הפלא למדיח א",
+    "chains": [
+     "KESHET",
+     "YOHANANOF"
+    ],
+    "min_price": 53.9
+   },
+   {
     "barcode": "8001841893990",
     "name": "טבליות למדיח פלטינום פיירי 37 יחידות",
     "chains": [
@@ -3171,15 +3180,6 @@
      "TIV_TAAM"
     ],
     "min_price": 39.9
-   },
-   {
-    "barcode": "7290108352009",
-    "name": "קפסולות גל למדיח סנו ספארק 50 יח",
-    "chains": [
-     "KESHET",
-     "TIV_TAAM"
-    ],
-    "min_price": 44.9
    }
   ],
   "מלח למדיח": [
@@ -3354,12 +3354,11 @@
     "min_price": 5.9
    },
    {
-    "barcode": "7290000041445",
-    "name": "גבינת קוטג מהדרין 5% 250 גרם",
+    "barcode": "7290000041452",
+    "name": "קוטג מהדרין 9% 250 גרם",
     "chains": [
      "KESHET",
      "SHUFERSAL",
-     "TIV_TAAM",
      "YOHANANOF"
     ],
     "min_price": 5.9
@@ -4647,7 +4646,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 5.9
+    "min_price": 6.9
    },
    {
     "barcode": "7290000001036",
