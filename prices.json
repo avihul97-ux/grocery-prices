@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -353,36 +353,47 @@
   },
   {
    "item": "טבליות למדיח",
-   "product": "קפסולות למדיח 28 יחידות",
-   "barcode": "7290112006462",
-   "chain": "שופרסל",
-   "branch": "שלי רמת גן- קריניצי",
-   "price": 43.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 43.9
-  },
-  {
-   "item": "טבליות למדיח",
-   "product": "קפסולות למדיח 28 יחידות",
-   "barcode": "7290112006462",
-   "chain": "קשת טעמים",
-   "branch": "קרית אליעזר",
-   "price": 39.9,
-   "promo_price": null,
-   "promo_desc": "",
-   "unit_price": 1.42
-  },
-  {
-   "item": "טבליות למדיח",
-   "product": "קפסולות למדיח 28 יחידות",
-   "barcode": "7290112006462",
+   "product": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
+   "barcode": "4640018993398",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
-   "price": 39.9,
+   "price": 63.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 39.9
+   "unit_price": 63.9
+  },
+  {
+   "item": "טבליות למדיח",
+   "product": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
+   "barcode": "4640018993398",
+   "chain": "טיב טעם",
+   "branch": "דלי כורזין גבעתיים",
+   "price": 75.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 75.9
+  },
+  {
+   "item": "טבליות למדיח",
+   "product": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
+   "barcode": "4640018993398",
+   "chain": "שופרסל",
+   "branch": "שלי רמת גן- מרום נווה",
+   "price": 67.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 67.9
+  },
+  {
+   "item": "טבליות למדיח",
+   "product": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
+   "barcode": "4640018993398",
+   "chain": "קשת טעמים",
+   "branch": "קרית אליעזר",
+   "price": 64.9,
+   "promo_price": null,
+   "promo_desc": "",
+   "unit_price": 1.08
   },
   {
    "item": "מלח למדיח",
@@ -1908,8 +1919,8 @@
     "min_price": 13.9
    },
    {
-    "barcode": "7290000318400",
-    "name": "פסטרמה בסגנון רומני 250ג",
+    "barcode": "7290014046016",
+    "name": "פסטרמה של פעם 250גרם",
     "chains": [
      "KESHET",
      "SHUFERSAL",
@@ -1918,14 +1929,14 @@
     "min_price": 26.9
    },
    {
-    "barcode": "7290005996276",
-    "name": "פסטרמה ברבקיו דק דק יחיע",
+    "barcode": "7290000318400",
+    "name": "פסטרמה בסגנון רומני 250ג",
     "chains": [
      "KESHET",
      "SHUFERSAL",
      "YOHANANOF"
     ],
-    "min_price": 13.9
+    "min_price": 26.9
    }
   ],
   "פרמזן": [
@@ -1972,12 +1983,12 @@
     "min_price": 155.0
    },
    {
-    "barcode": "7290015039635",
-    "name": "גבינת פרמזן 200ג אירו",
+    "barcode": "7290015039642",
+    "name": "גבינת פרמזן בשייקר 9",
     "chains": [
-     "SHUFERSAL"
+     "YOHANANOF"
     ],
-    "min_price": 27.9
+    "min_price": 19.9
    }
   ],
   "כוסות חדפ לשתייה חמה": [
@@ -2106,6 +2117,17 @@
     "min_price": 19.9
    },
    {
+    "barcode": "7290004129545",
+    "name": "גבינה לבנה 3% 250 גר",
+    "chains": [
+     "KESHET",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 5.9
+   },
+   {
     "barcode": "7290000047942",
     "name": "גבינה לבנה  5%  250 גר בדצ",
     "chains": [
@@ -2119,16 +2141,6 @@
    {
     "barcode": "7290102393268",
     "name": "גבינה לבנה 5% שומן 750גר",
-    "chains": [
-     "KESHET",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 17.61
-   },
-   {
-    "barcode": "7290004127862",
-    "name": "גבינה לבנה 5% 750 גרם",
     "chains": [
      "KESHET",
      "SHUFERSAL",
@@ -2200,6 +2212,17 @@
   ],
   "טבליות למדיח": [
    {
+    "barcode": "4640018993398",
+    "name": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
+    "chains": [
+     "KESHET",
+     "SHUFERSAL",
+     "TIV_TAAM",
+     "YOHANANOF"
+    ],
+    "min_price": 63.9
+   },
+   {
     "barcode": "7290112006462",
     "name": "קפסולות למדיח 28 יחידות",
     "chains": [
@@ -2208,16 +2231,6 @@
      "YOHANANOF"
     ],
     "min_price": 39.9
-   },
-   {
-    "barcode": "4640018993398",
-    "name": "טבליות למדיח פיניש קוואנטום רגיל 60 יח",
-    "chains": [
-     "SHUFERSAL",
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 63.9
    },
    {
     "barcode": "7290108351910",
@@ -2429,14 +2442,14 @@
     "min_price": 5.9
    },
    {
-    "barcode": "7290000041452",
-    "name": "קוטג מהדרין 9% 250 גרם",
+    "barcode": "7290116931241",
+    "name": "קוטג 12% תנובה 250 גרם",
     "chains": [
      "KESHET",
      "SHUFERSAL",
-     "YOHANANOF"
+     "TIV_TAAM"
     ],
-    "min_price": 5.9
+    "min_price": 6.9
    }
   ],
   "שניצל תירס 99 קלוריות": [
@@ -2974,16 +2987,6 @@
     "min_price": 34.9
    },
    {
-    "barcode": "7290019302612",
-    "name": "יין אדום חצי יבש 750 מ\"ל",
-    "chains": [
-     "KESHET",
-     "SHUFERSAL",
-     "YOHANANOF"
-    ],
-    "min_price": 44.9
-   },
-   {
     "barcode": "7290015781268",
     "name": "יין MOSCATO מוסקטו אדום 750 מל",
     "chains": [
@@ -3008,6 +3011,14 @@
      "SHUFERSAL"
     ],
     "min_price": 49.9
+   },
+   {
+    "barcode": "7296073754718",
+    "name": "יין אדום חצי יבש 750מ\"ל",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 59.9
    }
   ],
   "יין לבן": [
@@ -3424,20 +3435,20 @@
     "min_price": 6.9
    },
    {
+    "barcode": "7290000000664",
+    "name": "בצל ירוק",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 6.9
+   },
+   {
     "barcode": "7290011725167",
     "name": "בצל ירוק מהדרין - אר",
     "chains": [
      "YOHANANOF"
     ],
     "min_price": 6.9
-   },
-   {
-    "barcode": "693493305594",
-    "name": "בצל ירוק טרי מהשורש",
-    "chains": [
-     "KESHET"
-    ],
-    "min_price": 9.9
    }
   ],
   "גזר": [
@@ -3534,12 +3545,12 @@
     "min_price": 12.9
    },
    {
-    "barcode": "7290000965086",
-    "name": "מלון קנרי",
+    "barcode": "7290018824948",
+    "name": "מלון קפוא 1 ק\"ג",
     "chains": [
-     "SHUFERSAL"
+     "YOHANANOF"
     ],
-    "min_price": 11.9
+    "min_price": 22.9
    }
   ],
   "חלב": [
@@ -3737,7 +3748,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 13.9
+    "min_price": 12.9
    },
    {
     "barcode": "620",
