@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -720,10 +720,10 @@
    "barcode": "7290000000046",
    "chain": "שופרסל",
    "branch": "שלי רמת גן- קריניצי",
-   "price": 12.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 12.9
+   "unit_price": 11.9
   },
   {
    "item": "מלפפונים",
@@ -731,10 +731,10 @@
    "barcode": "7290000000695",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
-   "price": 9.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 8.9
   },
   {
    "item": "מלפפונים",
@@ -775,10 +775,10 @@
    "barcode": "691",
    "chain": "יוחננוף",
    "branch": "בן צבי תל אביב",
-   "price": 7.9,
+   "price": 6.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 7.9
+   "unit_price": 6.9
   },
   {
    "item": "לימונים",
@@ -2686,7 +2686,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 12.9
+    "min_price": 11.9
    },
    {
     "barcode": "7290000960548",
@@ -2702,7 +2702,7 @@
     "chains": [
      "SHUFERSAL"
     ],
-    "min_price": 13.9
+    "min_price": 12.9
    },
    {
     "barcode": "7290000000695",
@@ -2710,7 +2710,7 @@
     "chains": [
      "YOHANANOF"
     ],
-    "min_price": 9.9
+    "min_price": 8.9
    },
    {
     "barcode": "4",
@@ -2752,7 +2752,7 @@
     "chains": [
      "YOHANANOF"
     ],
-    "min_price": 7.9
+    "min_price": 6.9
    },
    {
     "barcode": "125",
@@ -2797,6 +2797,14 @@
     "min_price": 9.9
    },
    {
+    "barcode": "7290000960258",
+    "name": "תפוז אורגני במשקל",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 15.9
+   },
+   {
     "barcode": "797",
     "name": "תפוז",
     "chains": [
@@ -2811,14 +2819,6 @@
      "KESHET"
     ],
     "min_price": 7.9
-   },
-   {
-    "barcode": "7290000960258",
-    "name": "תפוז אורגני במשקל",
-    "chains": [
-     "SHUFERSAL"
-    ],
-    "min_price": 15.9
    },
    {
     "barcode": "4412432",
@@ -4059,14 +4059,6 @@
     "min_price": 10.9
    },
    {
-    "barcode": "7290000961279",
-    "name": "פלפל צהוב אורגני במשקל",
-    "chains": [
-     "SHUFERSAL"
-    ],
-    "min_price": 20.9
-   },
-   {
     "barcode": "734",
     "name": "פלפל צהוב",
     "chains": [
@@ -4081,6 +4073,14 @@
      "KESHET"
     ],
     "min_price": 8.9
+   },
+   {
+    "barcode": "7290000961279",
+    "name": "פלפל צהוב אורגני במשקל",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 20.9
    },
    {
     "barcode": "4412777",
