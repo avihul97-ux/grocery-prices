@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -995,10 +995,10 @@
    "barcode": "4412784",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 11.9
   },
   {
    "item": "עגבניות",
@@ -1061,10 +1061,10 @@
    "barcode": "4412814",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 12.9,
+   "price": 11.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 12.9
+   "unit_price": 11.9
   },
   {
    "item": "מלפפונים",
@@ -1127,10 +1127,10 @@
    "barcode": "4412586",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 11.9,
+   "price": 12.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 11.9
+   "unit_price": 12.9
   },
   {
    "item": "לימונים",
@@ -1193,10 +1193,10 @@
    "barcode": "4412432",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 9.9,
+   "price": 8.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 9.9
+   "unit_price": 8.9
   },
   {
    "item": "תפוזים",
@@ -1875,10 +1875,10 @@
    "barcode": "7290018825006",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 5.9,
+   "price": 6.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 5.9
+   "unit_price": 6.9
   },
   {
    "item": "גזר",
@@ -1963,10 +1963,10 @@
    "barcode": "4412807",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 11.9,
+   "price": 12.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 11.9
+   "unit_price": 12.9
   },
   {
    "item": "מלון",
@@ -2180,7 +2180,7 @@
   {
    "item": "בצל לבן",
    "product": "בצל יבש (לק\"ג)",
-   "barcode": "7290000000108",
+   "barcode": "7290000001083",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 4.9,
@@ -2205,10 +2205,10 @@
    "barcode": "9913019",
    "chain": "טיב טעם",
    "branch": "דלי כורזין גבעתיים",
-   "price": 6.9,
+   "price": 7.9,
    "promo_price": null,
    "promo_desc": "",
-   "unit_price": 6.9
+   "unit_price": 7.9
   },
   {
    "item": "בצל לבן",
@@ -2687,8 +2687,8 @@
     "min_price": 25.9
    },
    {
-    "barcode": "7290003229116",
-    "name": "פסטרמה בדבש 400 גרםטירת צבי",
+    "barcode": "7290003229123",
+    "name": "פסטרמה על גחלים 400 גרםטירת צבי",
     "chains": [
      "KESHET",
      "OSHER_AD",
@@ -4188,16 +4188,6 @@
     "min_price": 13.9
    },
    {
-    "barcode": "7290016823257",
-    "name": "חסה סלנובה מהדרין",
-    "chains": [
-     "KESHET",
-     "OSHER_AD",
-     "YOHANANOF"
-    ],
-    "min_price": 11.9
-   },
-   {
     "barcode": "7290000000978",
     "name": "חסה ברכת קטיף מהדרין",
     "chains": [
@@ -4206,6 +4196,16 @@
      "SHUFERSAL"
     ],
     "min_price": 5.9
+   },
+   {
+    "barcode": "7290016823257",
+    "name": "חסה סלנובה מהדרין",
+    "chains": [
+     "KESHET",
+     "OSHER_AD",
+     "YOHANANOF"
+    ],
+    "min_price": 11.9
    }
   ],
   "בולגרית": [
