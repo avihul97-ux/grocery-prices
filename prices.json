@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "city": "רמת גן והסביבה",
  "report": [
   {
@@ -2180,7 +2180,7 @@
   {
    "item": "בצל לבן",
    "product": "בצל יבש (לק\"ג)",
-   "barcode": "7290000001083",
+   "barcode": "7290000000108",
    "chain": "רמי לוי",
    "branch": "רמת גן  איילון",
    "price": 4.9,
@@ -3373,14 +3373,14 @@
     "min_price": 28.9
    },
    {
-    "barcode": "7290006739407",
-    "name": "שניצל תירס 98 קלוריות630",
+    "barcode": "7290109581774",
+    "name": "שניצל תירס במיוחד לי",
     "chains": [
+     "KESHET",
      "RAMI_LEVY",
-     "SHUFERSAL",
      "YOHANANOF"
     ],
-    "min_price": 26.9
+    "min_price": 25.9
    }
   ],
   "תירס רגיל": [
@@ -4806,20 +4806,20 @@
     "min_price": 4.9
    },
    {
+    "barcode": "7290000916248",
+    "name": "כרוב לבן אורגני",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 11.9
+   },
+   {
     "barcode": "7290000942315",
     "name": "כרוב אדום אורגני",
     "chains": [
      "SHUFERSAL"
     ],
     "min_price": 18.9
-   },
-   {
-    "barcode": "7290009000504",
-    "name": "כרוב לבן",
-    "chains": [
-     "OSHER_AD"
-    ],
-    "min_price": 3.9
    }
   ],
   "תירס": [
@@ -4995,12 +4995,12 @@
     "min_price": 18.9
    },
    {
-    "barcode": "7290000006699",
-    "name": "עגבניות שרי לובלו אש",
+    "barcode": "7290000000390",
+    "name": "עגבניות שרי וויטני",
     "chains": [
      "RAMI_LEVY"
     ],
-    "min_price": 24.9
+    "min_price": 18.9
    }
   ],
   "גמבה אדומה": [
@@ -5038,15 +5038,6 @@
     "min_price": 9.9
    },
    {
-    "barcode": "7290018823606",
-    "name": "פלפל אדום אורגני 300",
-    "chains": [
-     "TIV_TAAM",
-     "YOHANANOF"
-    ],
-    "min_price": 11.5
-   },
-   {
     "barcode": "7290000000091",
     "name": "פלפל אדום",
     "chains": [
@@ -5061,6 +5052,14 @@
      "RAMI_LEVY"
     ],
     "min_price": 7.9
+   },
+   {
+    "barcode": "7290000960760",
+    "name": "פלפל אדום אורגני",
+    "chains": [
+     "SHUFERSAL"
+    ],
+    "min_price": 20.9
    }
   ],
   "גמבה צהובה": [
